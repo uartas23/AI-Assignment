@@ -68,9 +68,9 @@ if prompt := st.chat_input("Type your response here..."):
     
     # Initialize the model with the system instruction
     model = genai.GenerativeModel(
-        model_name='gemini-1.5-flash',
-        system_instruction=system_instruction
-    )
+    model_name='gemini-1.5-flash-latest',
+    system_instruction=system_instruction
+)
     
     # Format the session state history into the format Gemini expects
     gemini_history = []
